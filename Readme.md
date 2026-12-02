@@ -43,5 +43,4 @@ All 6 tests pass, and the coverage report shows 100% for everything:
 
 ## Notes
 
-- I added a `coverage` script to `package.json` because the instructions said to run `npm run coverage` but it wasn't there yet.
-- AI helped me understand some parts of the assignment and helped me write this file.
+AI was used to reformat my readme.md file
